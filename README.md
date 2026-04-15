@@ -23,9 +23,6 @@ Instead of forcing users into hard labels, this project focuses on:
 
 ![Desktop results view](assets/screenshots/results-desktop.png)
 
-### Mobile Results
-
-![Mobile results view](assets/screenshots/results-mobile.png)
 
 ## Current MVP
 
