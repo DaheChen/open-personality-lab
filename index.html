@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBTI Plus | 连续人格测评 MVP</title>
+    <meta
+      name="description"
+      content="一个以大五人格为基础、强调连续维度与 facets 的线上人格测评 MVP。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="page-shell">
+      <header class="hero panel">
+        <nav class="topbar">
+          <a class="brand" href="#top">
+            <span class="brand-mark">M+</span>
+            <div>
+              <p class="eyebrow">PERSONALITY LAB</p>
+              <h1>MBTI Plus</h1>
+            </div>
+          </a>
+          <div class="topbar-actions">
+            <a class="ghost-link" href="#framework">方法说明</a>
+            <a class="primary-btn" href="#assessment">开始测试</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow">Big Five + Facets + Continuous Scores</p>
+            <h2>把人格从标签，升级成一张可解释的连续地图。</h2>
+            <p class="lead">
+              这不是“题目更长一点的 MBTI”，而是一套面向大众的连续人格测评体验。第一版基于大五人格框架，输出 5 个核心维度、15 个细分 facets 和更贴近真实行为的结果解释。
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#assessment">立即体验 MVP</a>
+              <a class="secondary-btn" href="#results">先看结果结构</a>
+            </div>
+            <div class="hero-signals">
+              <article class="signal-card">
+                <span class="signal-kicker">01</span>
+                <h3>连续维度</h3>
+                <p>你不是“非此即彼”，而是落在每条人格刻度上的某个位置。</p>
+              </article>
+              <article class="signal-card">
+                <span class="signal-kicker">02</span>
+                <h3>Facet 细分</h3>
+                <p>外向、尽责、开放不再是一句话，而会拆成更具体的行为倾向。</p>
+              </article>
+              <article class="signal-card">
+                <span class="signal-kicker">03</span>
+                <h3>升级空间</h3>
+                <p>当前先做高体验 MVP，后续可接入 IRT 与 CAT 做更聪明的出题。</p>
+              </article>
+            </div>
+          </section>
+
+          <aside class="hero-aside">
+            <div class="glass-stack">
+              <section class="snapshot-card">
+                <p class="eyebrow">结果示意</p>
+                <h3>一份结果，不再只给你一个类型。</h3>
+                <div class="mini-bars">
+                  <div>
+                    <div class="metric-row">
+                      <span>外向性</span>
+                      <strong>68</strong>
+                    </div>
+                    <div class="bar"><span style="width: 68%"></span></div>
+                  </div>
+                  <div>
+                    <div class="metric-row">
+                      <span>宜人性</span>
+                      <strong>57</strong>
+                    </div>
+                    <div class="bar"><span style="width: 57%"></span></div>
+                  </div>
+                  <div>
+                    <div class="metric-row">
+                      <span>尽责性</span>
+                      <strong>81</strong>
+                    </div>
+                    <div class="bar"><span style="width: 81%"></span></div>
+                  </div>
+                  <div>
+                    <div class="metric-row">
+                      <span>情绪敏感性</span>
+                      <strong>43</strong>
+                    </div>
+                    <div class="bar"><span style="width: 43%"></span></div>
+                  </div>
+                  <div>
+                    <div class="metric-row">
+                      <span>开放性</span>
+                      <strong>72</strong>
+                    </div>
+                    <div class="bar"><span style="width: 72%"></span></div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="quote-card">
+                <p class="eyebrow">为何更细</p>
+                <p>
+                  同样是“外向偏高”的人，也可能是“表达积极但不追刺激”，或者“高刺激寻求但不喜欢主导交流”。Facet 的意义就是把这些差异解释清楚。
+                </p>
+              </section>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section panel" id="framework">
+          <div class="section-heading">
+            <p class="eyebrow">测评框架</p>
+            <h3>第一版走通用路线：大五人格作为底层，结果用连续分数表达。</h3>
+          </div>
+          <div class="framework-grid">
+            <article class="info-card accent-a">
+              <span class="card-index">A</span>
+              <h4>Big Five</h4>
+              <p>用 5 个稳定的大维度描述人格，比类型划分更适合做连续画像。</p>
+            </article>
+            <article class="info-card accent-b">
+              <span class="card-index">B</span>
+              <h4>连续人格</h4>
+              <p>每个维度用 0 到 100 分表示位置，避免“边界人群”被硬切分。</p>
+            </article>
+            <article class="info-card accent-c">
+              <span class="card-index">C</span>
+              <h4>Facets</h4>
+              <p>每个大维度再拆 3 个细分面向，让结果能解释行为，而不是堆概念。</p>
+            </article>
+            <article class="info-card accent-d">
+              <span class="card-index">D</span>
+              <h4>IRT / CAT</h4>
+              <p>后续通过题目质量分析和自适应出题，提升效率与测量精度。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section panel">
+          <div class="section-heading">
+            <p class="eyebrow">Facet 蓝图</p>
+            <h3>每个大维度下先做 3 个 facets，MVP 共 15 个细分面向。</h3>
+          </div>
+          <div class="facet-grid" id="facet-grid"></div>
+        </section>
+
+        <section class="section panel intro-panel" id="journey">
+          <div class="section-heading">
+            <p class="eyebrow">开始之前</p>
+            <h3>先用 1 分钟理解这套测试，再决定是直接开始，还是接着上次进度继续。</h3>
+          </div>
+          <div class="intro-grid">
+            <section class="journey-card">
+              <p class="eyebrow">测试体验</p>
+              <h4>这是一个更像产品而不是传统问卷的测评流程。</h4>
+              <p>
+                你会看到当前题目所在维度、实时进度、动态画像预览，以及完成后的连续结果摘要。系统会自动保存答题进度，适合分段完成。
+              </p>
+              <div class="journey-actions">
+                <button class="primary-btn" id="start-assessment" type="button">从头开始</button>
+                <button class="secondary-btn" id="resume-assessment" type="button">继续上次进度</button>
+              </div>
+            </section>
+
+            <section class="journey-stats">
+              <article class="stat-card">
+                <span class="stat-label">题量</span>
+                <strong>30 题</strong>
+                <p>每个 facet 2 题，正反向平衡。</p>
+              </article>
+              <article class="stat-card">
+                <span class="stat-label">预计时长</span>
+                <strong id="estimated-time">约 6 分钟</strong>
+                <p>系统会根据当前进度自动更新。</p>
+              </article>
+              <article class="stat-card">
+                <span class="stat-label">当前进度</span>
+                <strong id="answered-progress">0 / 30</strong>
+                <p id="save-status">尚未开始，本地不会上传任何结果。</p>
+              </article>
+            </section>
+          </div>
+        </section>
+
+        <section class="section panel assessment-panel" id="assessment">
+          <div class="section-heading">
+            <p class="eyebrow">Assessment MVP</p>
+            <h3>完成这套 30 题问卷，你会得到 5 个维度与 15 个 facets 的人格画像。</h3>
+          </div>
+
+          <div class="assessment-grid">
+            <section class="question-panel">
+              <div class="question-status">
+                <div>
+                  <p class="eyebrow">当前题目</p>
+                  <p class="question-meta"><span id="question-domain">外向性</span> · <span id="question-facet">社交主动</span></p>
+                </div>
+                <div class="progress-shell">
+                  <span class="progress-pill" id="progress-count">1 / 30</span>
+                  <div class="progress-track"><span id="progress-bar"></span></div>
+                </div>
+              </div>
+
+              <article class="question-card">
+                <h4 id="question-text">我通常会主动向别人开启一段对话。</h4>
+                <p class="question-note">
+                  请按第一反应作答，不要纠结“理想中的自己”，尽量选择更接近日常行为的答案。
+                </p>
+              </article>
+
+              <div class="likert-labels">
+                <span>非常不像我</span>
+                <span>非常像我</span>
+              </div>
+              <div class="choice-grid" id="choice-grid"></div>
+
+              <div class="stage-footer">
+                <button class="secondary-btn small" id="prev-question" type="button">上一题</button>
+                <button class="ghost-link button-link small" id="skip-question" type="button">跳过</button>
+                <button class="primary-btn small" id="next-question" type="button">下一题</button>
+              </div>
+            </section>
+
+            <aside class="live-panel">
+              <div class="live-card soft-highlight">
+                <p class="eyebrow">测试状态</p>
+                <h4 id="assessment-status-title">你还没有开始作答。</h4>
+                <p id="assessment-status-copy">开始后系统会自动保存你的答题进度，并实时更新当前完成度。</p>
+              </div>
+
+              <div class="live-card">
+                <p class="eyebrow">实时画像预览</p>
+                <h4>系统会边答边估计你的当前轮廓。</h4>
+                <div class="live-traits" id="live-traits"></div>
+              </div>
+
+              <div class="live-card muted">
+                <p class="eyebrow">当前设计</p>
+                <ul class="bullet-list">
+                  <li>共 30 题，5 点量表</li>
+                  <li>每个 facet 2 题，含正反向平衡</li>
+                  <li>结果先做连续分数，后续再升级 IRT / CAT</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section panel results-panel" id="results">
+          <div class="section-heading">
+            <p class="eyebrow">Results</p>
+            <h3>结果页会先给“你最突出的轮廓”，再给维度和 facets 细分。</h3>
+          </div>
+
+          <div class="results-shell">
+            <section class="summary-card">
+              <p class="eyebrow">结果摘要</p>
+              <h4 id="summary-title">完成测评后，你的连续人格摘要会显示在这里。</h4>
+              <p id="summary-copy">
+                当前页面是一个可交互的 MVP。你完成全部题目后，系统会根据你的选择自动生成摘要、5 个维度分数和 15 个 facets 结果。
+              </p>
+              <div class="summary-tags" id="summary-tags">
+                <span>连续分数</span>
+                <span>facet 画像</span>
+                <span>情境解释</span>
+              </div>
+              <div class="summary-actions">
+                <button class="secondary-btn small" id="copy-summary" type="button">复制摘要</button>
+                <button class="secondary-btn small" id="download-report" type="button">下载结果 JSON</button>
+              </div>
+            </section>
+
+            <section class="domain-card">
+              <div class="card-header-inline">
+                <div>
+                  <p class="eyebrow">五大维度</p>
+                  <h4>Domain Scores</h4>
+                </div>
+                <button class="secondary-btn small" id="restart-assessment" type="button">重新测试</button>
+              </div>
+              <div class="domain-list" id="domain-list"></div>
+            </section>
+
+            <section class="facet-results-card">
+              <div class="card-header-inline">
+                <div>
+                  <p class="eyebrow">15 个 Facets</p>
+                  <h4>更细的人格展开</h4>
+                </div>
+              </div>
+              <div class="facet-results-grid" id="facet-results-grid"></div>
+            </section>
+
+            <section class="guide-card">
+              <p class="eyebrow">如何理解结果</p>
+              <div class="guide-grid">
+                <article>
+                  <h5>不要把分数当标签</h5>
+                  <p>高低分代表相对倾向，不代表好坏。不同场景下，同一特质可能有不同优势。</p>
+                </article>
+                <article>
+                  <h5>先看维度，再看 facet</h5>
+                  <p>维度给你总轮廓，facet 才更像具体的行为切片，能解释“为什么你会这样做”。</p>
+                </article>
+                <article>
+                  <h5>把结果当成讨论起点</h5>
+                  <p>这更适合帮助你理解自己、关系和工作风格，而不是用来替代正式心理诊断。</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="scenario-card">
+              <div class="card-header-inline">
+                <div>
+                  <p class="eyebrow">场景化解释</p>
+                  <h4>如果把结果放进真实生活里</h4>
+                </div>
+              </div>
+              <div class="scenario-grid" id="scenario-grid"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
